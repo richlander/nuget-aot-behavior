@@ -88,5 +88,5 @@ dotnet run --project src/nuget-aot -- --help
 ## AOT Publishing
 
 ```sh
-dotnet publish src/nuget-aot -c Release
+dotnet publish src/nuget-aot
 ```
